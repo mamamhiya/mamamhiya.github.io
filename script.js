@@ -66,7 +66,7 @@ const translations = {
         navProjects: "โปรเจกต์",
         navContact: "ติดต่อ",
         heroEyebrow: "นักศึกษาวิทยาการคอมพิวเตอร์",
-        heroGreeting: "สวัสดีครับ ผม ",
+        heroGreeting: "สวัสดีครับ",
         name: "วรมินทร์ แง่พรหม",
         heroDescription: "ผมเป็นนักศึกษาวิทยาการคอมพิวเตอร์ มหาวิทยาลัยราชภัฏอุดรธานี สนใจด้านปัญญาประดิษฐ์และวิทยาการข้อมูล",
         exploreProjects: "ดูโปรเจกต์ของผม",

@@ -209,6 +209,24 @@ a:focus-visible {
     color: var(--ink);
 }
 
+.thai-name-break,
+.thai-name-prefix {
+    display: none;
+}
+
+html[lang="th"] .thai-name-break {
+    display: initial;
+}
+
+html[lang="th"] .thai-name-prefix {
+    display: inline;
+}
+
+html[lang="th"] .hero-name {
+    display: inline-block;
+    white-space: nowrap;
+}
+
 .hero-description {
     max-width: 500px;
     margin: 18px 0 25px;
@@ -423,6 +441,10 @@ a:focus-visible {
     .profile-img {
         width: 116px;
         height: 116px;
+    }
+
+    html[lang="th"] .hero-name {
+        font-size: clamp(1.1rem, 8vw, 2rem);
     }
 
     .skills-grid,
