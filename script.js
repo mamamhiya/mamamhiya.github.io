@@ -112,17 +112,16 @@ const translations = {
 const root = document.documentElement;
 const themeToggle = document.querySelector("#theme-toggle");
 const themeLabel = document.querySelector("#theme-label");
-const themeIcon = document.querySelector(".theme-icon");
 const languageSelect = document.querySelector("#language-select");
 
 function setTheme(theme) {
     root.dataset.theme = theme;
     const isDark = theme === "dark";
-    const labelKey = isDark ? "switchToLight" : "switchToDark";
-    themeLabel.textContent = translations[languageSelect.value][labelKey];
-    themeToggle.setAttribute("aria-label", translations[languageSelect.value][labelKey]);
+    const label = translations[languageSelect.value][isDark ? "switchToLight" : "switchToDark"];
+    themeLabel.textContent = label;
+    themeToggle.setAttribute("aria-label", label);
+    themeToggle.setAttribute("title", label);
     themeToggle.setAttribute("aria-pressed", String(isDark));
-    themeIcon.textContent = isDark ? "☀" : "☾";
     document.querySelector('meta[name="theme-color"]').content = isDark ? "#101827" : "#f4f7fb";
     localStorage.setItem("portfolio-theme", theme);
 }
@@ -146,8 +145,10 @@ function setLanguage(language) {
 
     document.title = dictionary.title;
     languageSelect.setAttribute("aria-label", dictionary.languageLabel);
-    themeLabel.textContent = dictionary[root.dataset.theme === "dark" ? "switchToLight" : "switchToDark"];
-    themeToggle.setAttribute("aria-label", themeLabel.textContent);
+    const themeLabelText = dictionary[root.dataset.theme === "dark" ? "switchToLight" : "switchToDark"];
+    themeLabel.textContent = themeLabelText;
+    themeToggle.setAttribute("aria-label", themeLabelText);
+    themeToggle.setAttribute("title", themeLabelText);
     languageSelect.value = language;
     localStorage.setItem("portfolio-language", language);
 }

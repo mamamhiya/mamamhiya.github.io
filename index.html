@@ -24,8 +24,11 @@
             </nav>
             <div class="display-controls">
                 <button class="theme-toggle" id="theme-toggle" type="button" aria-pressed="false">
-                    <span class="theme-icon" aria-hidden="true">☾</span>
-                    <span id="theme-label">Dark</span>
+                    <span class="theme-icon" aria-hidden="true">
+                        <span class="theme-icon-moon">🌙</span>
+                        <span class="theme-icon-sun">☀️</span>
+                    </span>
+                    <span class="visually-hidden" id="theme-label">Dark mode</span>
                 </button>
                 <label class="visually-hidden" for="language-select">Language</label>
                 <select id="language-select" aria-label="Language" data-i18n-aria-label="languageLabel">
