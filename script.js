@@ -122,7 +122,7 @@ function setTheme(theme) {
     themeToggle.setAttribute("aria-label", label);
     themeToggle.setAttribute("title", label);
     themeToggle.setAttribute("aria-pressed", String(isDark));
-    document.querySelector('meta[name="theme-color"]').content = isDark ? "#101827" : "#f4f7fb";
+    document.querySelector('meta[name="theme-color"]').content = isDark ? "#0f1a12" : "#f6f9ec";
     localStorage.setItem("portfolio-theme", theme);
 }
 

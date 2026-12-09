@@ -1,33 +1,37 @@
 :root {
     color-scheme: light;
-    --ink: #18243a;
-    --muted: #64748b;
-    --accent: #4968e8;
-    --accent-dark: #344fc3;
+    --ink: #1c2a1e;
+    --muted: #5f6f60;
+    --accent: #1f7a3f;
+    --accent-dark: #155f30;
+    --highlight: #f0b429;
+    --highlight-dark: #d99a10;
     --surface: #ffffff;
-    --surface-subtle: #fbfcfe;
-    --line: #e7ebf2;
-    --background: #f4f7fb;
-    --hero-glow: rgba(196, 207, 255, 0.5);
-    --shadow: rgba(34, 49, 88, 0.06);
+    --surface-subtle: #fbfdf6;
+    --line: #e4ecdb;
+    --background: #f6f9ec;
+    --hero-glow: rgba(244, 208, 96, 0.45);
+    --shadow: rgba(46, 74, 50, 0.07);
     --profile-border: #ffffff;
-    --footer-background: #202c47;
+    --footer-background: #22402c;
 }
 
 [data-theme="dark"] {
     color-scheme: dark;
-    --ink: #e7edf8;
-    --muted: #a3b0c5;
-    --accent: #a5b4fc;
-    --accent-dark: #c3ceff;
-    --surface: #182235;
-    --surface-subtle: #1d2a40;
-    --line: #2b3a52;
-    --background: #101827;
-    --hero-glow: rgba(90, 108, 190, 0.2);
-    --shadow: rgba(0, 0, 0, 0.2);
-    --profile-border: #26344b;
-    --footer-background: #0c1422;
+    --ink: #e9f2e9;
+    --muted: #a7b8a9;
+    --accent: #7fd99a;
+    --accent-dark: #a9e8b9;
+    --highlight: #f4c95d;
+    --highlight-dark: #e0b040;
+    --surface: #17251b;
+    --surface-subtle: #1c2c21;
+    --line: #2c3f31;
+    --background: #0f1a12;
+    --hero-glow: rgba(127, 217, 154, 0.18);
+    --shadow: rgba(0, 0, 0, 0.28);
+    --profile-border: #24382a;
+    --footer-background: #0a130d;
 }
 
 * {
@@ -53,7 +57,7 @@ a {
 }
 
 a:focus-visible {
-    outline: 3px solid #93a4ff;
+    outline: 3px solid #b8860b;
     outline-offset: 4px;
 }
 
@@ -76,7 +80,7 @@ a:focus-visible {
 }
 
 .brand span {
-    color: var(--accent);
+    color: var(--highlight);
 }
 
 .site-header nav {
@@ -279,8 +283,8 @@ html[lang="th"] .hero-name {
     gap: 10px;
     padding: 11px 17px;
     border-radius: 9px;
-    background: var(--accent);
-    color: white;
+    background: var(--highlight);
+    color: #1f2a14;
     font-size: 0.9rem;
     font-weight: 700;
     text-decoration: none;
@@ -289,7 +293,7 @@ html[lang="th"] .hero-name {
 
 .button:hover {
     transform: translateY(-2px);
-    background: var(--accent-dark);
+    background: var(--highlight-dark);
 }
 
 .profile-img {
@@ -299,7 +303,7 @@ html[lang="th"] .hero-name {
     border: 6px solid var(--profile-border);
     border-radius: 50%;
     object-fit: cover;
-    box-shadow: 0 10px 32px rgba(44, 58, 103, 0.18);
+    box-shadow: 0 10px 32px rgba(31, 80, 45, 0.18);
 }
 
 .section {
@@ -341,7 +345,7 @@ html[lang="th"] .hero-name {
 }
 
 .skill-card {
-    border-left: 3px solid var(--accent);
+    border-left: 3px solid var(--highlight);
 }
 
 .skill-card h3,
@@ -423,7 +427,7 @@ html[lang="th"] .hero-name {
 }
 
 .contact-footer .eyebrow {
-    color: #aab8ff;
+    color: var(--highlight);
 }
 
 .contact-links {
@@ -434,10 +438,14 @@ html[lang="th"] .hero-name {
 }
 
 .contact-links a {
-    color: #e0e6f4;
+    color: #eef3e2;
     font-size: 0.9rem;
     text-decoration: none;
     transition: color 160ms ease;
+}
+
+.contact-links a:hover {
+    color: var(--highlight);
 }
 
 @media (max-width: 640px) {
